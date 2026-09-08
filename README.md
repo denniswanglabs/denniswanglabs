@@ -1,79 +1,61 @@
 # Dennis Wang
 
-**Agentic-AI builder and technical-video communicator.** I ship autonomous agents end-to-end, then make the walkthroughs, demos, and docs that get other developers building with them. Mechanical engineer (NTHU) who crossed into AI and stayed.
+**Mechanical engineer: thermal-fluid science, instrumentation and test rigs, and AI tooling built on first principles.**
 
-[![Focus](https://img.shields.io/badge/Focus-Agentic_AI-76B900?style=flat-square)](https://github.com/denniswanglabs)
-[![Demo](https://img.shields.io/badge/Demo-Walk_Agent_video-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/g-LlnJyLMzc)
-[![Studio](https://img.shields.io/badge/Luceo_Studio-luceostudio.com-0A0A0A?style=flat-square)](https://luceostudio.com)
+Ann Arbor, MI · M.S.E. Mechanical Engineering, University of Michigan (2026–2028, expected)
 
----
-
-## What I do
-
-- **Build agents that do real work.** Browser-driving agents, sandboxed runtimes, and orchestration loops — wired up, deployed, and demoable, not slideware.
-- **Make the work legible.** Through [Luceo Studio](https://luceostudio.com) I produce technical product videos and walkthroughs for developer-facing SaaS, so a project's value lands in the first thirty seconds.
-- **Work across languages and audiences.** Native Chinese (Taiwanese), fluent English, working Spanish — built for an APAC developer community.
-
-This is the dual proof a developer advocate is hired on: I use the tools I talk about, and I can teach them. The pinned repos below are the receipts.
+[![Portfolio](https://img.shields.io/badge/Portfolio-chienyinwang.vercel.app-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://chienyinwang.vercel.app)
+[![Resume](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-B7410E?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://chienyinwang.vercel.app/resume.pdf)
 
 ---
 
-## Featured work
+## Walk Agent — Winner, NVIDIA Agent Hackathon (GTC Taipei 2026)
 
-### Walk Agent — won the NVIDIA Agent Hackathon (GTC Taipei 2026)
+An autonomous web agent on the NVIDIA stack. Selected by NVIDIA judges for "innovation and technical use of NemoClaw."
 
-Give it a URL and a goal; get back a finished product-walkthrough video. **Nemotron 3 Super 120B** selects every action inside a **NemoClaw** sandbox (served via **NIM**), while host-side Playwright drives a real browser and Remotion renders the trajectory into a clean 1080p tutorial — no human in the loop. Three NVIDIA products end to end: "Nemotron all the way down" through the proposer loop.
+- **Sandboxed discovery, host-side performance.** The Nemotron 3 Super 120B agent is isolated in a NemoClaw sandbox under seccomp and network-policy guardrails. A sandboxed discovery pass logs actions that a host-side performer replays, so untrusted page content never reaches the host.
+- **Measured, not asserted.** A 12-target evaluation suite with independent grading raised task success from about 58% to about 92% and cut mean run time 46%.
 
 [![Repo](https://img.shields.io/badge/Repo-promo--agent-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/denniswanglabs/promo-agent)
-[![Watch the demo](https://img.shields.io/badge/Watch-2_min_demo-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/g-LlnJyLMzc)
+[![Demo](https://img.shields.io/badge/Demo-video-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/g-LlnJyLMzc)
+
+`promo-agent` is the hackathon entry, frozen at tag `v1.0-gtc-taipei-winner`. [`walk`](https://github.com/denniswanglabs/walk) is the productized line of Walk Agent.
 
 ---
 
-## Pinned repositories
+## Engineering
 
-| Repository | What it is |
-| --- | --- |
-| **[promo-agent](https://github.com/denniswanglabs/promo-agent)** (Walk Agent) | Autonomous web agent that turns a URL + goal into a polished walkthrough video. Nemotron 3 Super 120B for action selection, NemoClaw sandbox, NIM serving; Playwright + Remotion for the cinematic recording. **NVIDIA Agent Hackathon winner, GTC Taipei 2026.** |
-| **[ashlar](https://github.com/denniswanglabs/ashlar)** | A multi-lane timeline editor for code-driven video: Manim (Python) and Remotion (React) scenes stacked on one timeline, with TTS narration and optional AI scene generation, exported to a single MP4. *(Python)* |
+Detail and figures: [chienyinwang.vercel.app](https://chienyinwang.vercel.app/#engineering)
 
----
-
-## Tech stack
-
-**Agents &amp; serving**
-
-![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA_Nemotron-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-
-**Languages &amp; runtime**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-**Video &amp; rendering**
-
-![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square&logo=remotion&logoColor=white)
-![Manim](https://img.shields.io/badge/Manim-FFA500?style=flat-square)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+- **[Diamond-grain extraction from grinding-wheel scans](https://chienyinwang.vercel.app/#engineering)** — per-grain base-line detection on Keyence VK-X110 laser-scan height maps, a solid-closure rule that adds no unmeasured surface, and STEP export of grain solids for contact simulation; plus a browser review tool to adjust each base line, record accept/reject verdicts, and drive the CAD bake.
+- **[Sliding Stretch-Bending](https://chienyinwang.vercel.app/#engineering)** — a wire-forming process that makes multi-radius TAVI wires in a single draw, reducing manufacturing time. First-author poster, PRESM 2025 (Chiang Mai).
+- **[Instrumentation and test rigs](https://chienyinwang.vercel.app/#engineering)** — Python control of a Zaber stage with Arduino load-cell force feedback and data logging; a cantilever rig with laser displacement sensing that measures wire tip stiffness at 0.05 N per gram.
+- **[Expandable pVAD mechanism](https://chienyinwang.vercel.app/#engineering)** — prototyped 80% radial compression of a 14 mm impeller; Nitinol shape-memory actuation via controlled heating, with stress–strain analysis of the impeller.
+- **[Autoinjector failure diagnostics](https://chienyinwang.vercel.app/#engineering)** — a non-destructive framework built from high-speed video of stopper–drug air-compression dynamics, detecting plunger-actuation failures and needle blockages; co-developed a first-principles extended-Bernoulli model of injection time across design and fluid parameters.
+- **[Wire straightening at 0.1 mm](https://chienyinwang.vercel.app/#engineering)** — extended straightening capability from 0.2 mm to 0.1 mm wires through reduced curvature radii; magnetic oil-filtration system and robotic-arm components in Inventor that automate wire welding.
 
 ---
 
-## Communicating, not just shipping
+## Software
 
-[**Luceo Studio**](https://luceostudio.com) is my video studio for technical SaaS — turning agent runtimes, dev tools, and product launches into walkthroughs developers actually watch.
+- **[Filmo](https://github.com/denniswanglabs/filmo)** (MIT) — an agentic launch-film producer, live at [filmo.dev](https://filmo.dev). Reads a live product page, diagnoses the conversion gap, plans and prices the cut, gates production on credits, and renders 1080p output from a curated scene library on a Railway worker behind automated delivery checks.
+- **Delimar** — bilingual company website for a seafood processor, Next.js, 248 static routes, live at [delimarcr.com](https://delimarcr.com). Also an AI retouching pipeline turning phone photos into 25+ retail-grade 2K packshots, behind an exact-logo QA gate.
+- **Luceo Studio** — founded Apr 2026: an AI production toolchain of Claude Code agent skills that chain web research and Remotion rendering. 10+ technical explainer and product films shipped, three sold to paying clients. [luceostudio.com](https://luceostudio.com)
+- **[dennis-portfolio](https://github.com/denniswanglabs/dennis-portfolio)** — source of the personal site (Next.js), live at [chienyinwang.vercel.app](https://chienyinwang.vercel.app).
 
-[![Website](https://img.shields.io/badge/Website-luceostudio.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://luceostudio.com)
-[![YouTube](https://img.shields.io/badge/YouTube-@luceo--studio-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@luceo-studio)
+[![Filmo repo](https://img.shields.io/badge/Repo-filmo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/denniswanglabs/filmo)
+[![Portfolio repo](https://img.shields.io/badge/Repo-dennis--portfolio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/denniswanglabs/dennis-portfolio)
 
 ---
 
-## Contact
+## Tools
 
-[![Email](https://img.shields.io/badge/Email-dwanglu02@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dwanglu02@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-denniswanglabs-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/denniswanglabs)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dennis_Wang_Lu-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chien-yin-dennis-wang-lu/)
+**Thermal and Analysis** — heat transfer and thermal-fluids, finite element analysis, Python (NumPy/SciPy), MATLAB
 
-**Languages:** Chinese (native) · English (fluent, TOEFL 110) · Spanish (working)
+**Instrumentation and Data Acquisition** — load cells, laser displacement sensors, Zaber stages, Arduino, high-speed video, logging
+
+**CAD** — Inventor, AutoCAD, CadQuery/STEP, Blender for technical renders
+
+**Software and AI Tooling** — TypeScript/React/Next.js, Postgres, Playwright, Remotion; Claude Code agents; NVIDIA NIM, NemoClaw
+
+**Languages** — English (fluent), Spanish (fluent), Chinese (fluent)
